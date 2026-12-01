@@ -15,7 +15,7 @@ COPY app/views ./app/views
 RUN npm run build
 
 # ── Stage 2: runtime ──────────────────────────────────────────────────────────
-FROM php:8.2-apache
+FROM php:8.6-apache
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends libzip-dev curl \
